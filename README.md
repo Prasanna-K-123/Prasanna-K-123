@@ -1,21 +1,19 @@
 # Prasanna K
 
-**Credit-risk analytics · Model validation · Quantitative decision science**
+I’m pursuing an M.A. in Actuarial Economics at Madras School of Economics, Chennai, after completing a B.Sc. in Mathematics at Loyola College, Chennai (2023–2026). I’m looking for a summer 2027 internship in quantitative research, financial risk or applied data science.
 
-I am pursuing **M.A. Actuarial Economics at Madras School of Economics, Chennai**, after completing **B.Sc. Mathematics at Loyola College, Chennai (2023–2026)**. I am seeking **summer 2027 internships** in credit-risk analytics, model validation and decision science.
+I use Python, SQL and Excel to investigate financial questions. My research includes the code, the data sources and a short memo on what the results support.
 
-My project portfolio connects statistical evidence to practical decisions. The studies include reproducible code, evaluation against baselines, decision memos and interactive evidence explorers. Their limitations and negative findings are part of the results.
+## Selected research
 
-## Start here
+- **[Bank-failure model validation](https://github.com/Prasanna-K-123/credit-risk-model-validation).** A monitoring rule missed nine of ten failures in a later group of US banks, even though the model ranked failures well across the full test set. I traced the missed cases and recommended restricting the rule to research use.
+- **[Treasury hedging and liquidity](https://github.com/Prasanna-K-123/treasury-alm).** I compared four interest-rate hedges for a synthetic benefit portfolio using Federal Reserve yield curves. Across 84 held-out months, the selected hedge reduced the root-mean-square error in surplus by 59% relative to duration matching.
+- **[Indian inflation data as published](https://github.com/Prasanna-K-123/inflation-vintages).** I reconstructed provisional and revised CPI figures from 48 official releases. Using only figures available at each forecast date, the previous inflation reading beat a fitted autoregression over 18 held-out releases.
 
-| Project | Decision and evidence |
-|---|---|
-| [Consumer credit risk and review strategy](https://github.com/Prasanna-K-123/consumer-credit-risk-strategy) | Built scoring, readable CART segments and review-policy sensitivity in Python/SQL. A historical Taiwan queue of 600 clients (10% capacity) captured 33.4% of observed defaults. Five cost assumptions expose workload tradeoffs; separate official US reporting adds market context. Outcome concentration does not measure prevention. |
-| [US card loss forecasting and scenarios](https://github.com/Prasanna-K-123/us-card-loss-forecasting) | Forecasted aggregate US bankcard charge-off rates using archived information at each origin. Evaluated 46 quarters with independent Ridge refits, input-support diagnostics and uncertainty checks. An editable Excel workbook makes the hypothetical exposure/loss bridge inspectable. |
-| [Bank-risk model validation](https://github.com/Prasanna-K-123/credit-risk-model-validation) | Public FDIC data, purged temporal evaluation, calibration and independently recomputed evidence. A post-hoc later historical cohort exposed 9 missed failures out of 10, restricting use despite strong pooled ranking. |
+## More of my work
 
-**[Explore the research portfolio](https://prasanna-k-123.github.io/financial-decision-lab/portfolio.html#consumer-credit)** for results, methods, source code and demonstrations.
+- **Credit and insurance.** [consumer credit scoring and review capacity](https://github.com/Prasanna-K-123/consumer-credit-risk-strategy), [US bankcard loss forecasts](https://github.com/Prasanna-K-123/us-card-loss-forecasting) and [insurance pricing and reserve uncertainty](https://github.com/Prasanna-K-123/insurance-price-reserve-risk).
+- **Corporate finance.** [cash generation and capital allocation](https://github.com/Prasanna-K-123/financial-decision-lab) at Microsoft, Target and Infosys, using issuer filings, a ten-year financial model and an independently checked Excel workbook.
+- **Applied data science.** [customer targeting in a randomized trial](https://github.com/Prasanna-K-123/causal-customer-decisions) and [retail sales forecasting and simulated inventory decisions](https://github.com/Prasanna-K-123/demand-inventory).
 
-The nine-study portfolio also covers [causal customer decisions](https://github.com/Prasanna-K-123/causal-customer-decisions), [operational forecasting and allocation](https://github.com/Prasanna-K-123/demand-inventory), [financial-statement and funding decisions](https://github.com/Prasanna-K-123/financial-decision-lab), [Indian inflation release vintages](https://github.com/Prasanna-K-123/inflation-vintages), [Treasury asset–liability and liquidity decisions](https://github.com/Prasanna-K-123/treasury-alm), and [insurance pricing and reserve uncertainty](https://github.com/Prasanna-K-123/insurance-price-reserve-risk).
-
-[LinkedIn](https://www.linkedin.com/in/prasanna-k-964716384/)
+[Interactive research portfolio](https://prasanna-k-123.github.io/financial-decision-lab/portfolio.html) · [LinkedIn](https://www.linkedin.com/in/prasanna-k-964716384/)
